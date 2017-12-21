@@ -6,6 +6,9 @@ Examples for the Ising model:
 * http://mattbierbaum.github.io/ising.js/
 * https://physics.weber.edu/schroeder/software/demos/IsingModel.html
 
+Some resources for learning JavaScript:
+* [Mozilla Developer Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [EdX course focussing on biological modelling](https://courses.edx.org/courses/course-v1:EPFLx+NiC1.0x+3T2016/courseware/4152ec9f672e4af599ad47fc8bb313d9/cd1f9879604a43858c05f23c69515717/)
 ## MATLAB-based
 Can create applications for visualization, but no official software for creating web-based apps.
 
