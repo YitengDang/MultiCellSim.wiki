@@ -1,11 +1,7 @@
 ## Features to add
-* Pause button. Pressing "pause" should halt the simulation, but upon pressing "run" the simulation should continue rather than start from a new initial configuration.
-* Graphics like the phenotype diagram, the Hamiltonian gradient field, the entropy map, to help us predict the behavior of the automaton with the set of parameters that we have choosen.
-
-YD: This will probably go into other apps (a separately one for each feature).
+* Initiate lattices with a given spatial index I.
 * Statistics about the simulation like p(t) or I(t).
-
-YD: Could be integrated into the same app.
+* Graphics like the phenotype diagram, the Hamiltonian gradient field, the entropy map, to help us predict the behavior of the automaton with the set of parameters that we have chosen.
 
 ## Troubleshooting
 The following is a list of possible errors the MATLAB application could give. The errors below are displayed as "Error msg. #" in the MATLAB command window.
