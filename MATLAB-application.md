@@ -1,9 +1,11 @@
+## Model extensions
+* Multiple cell types
+
 ## Possible features to add
-* Graphics like the phenotype diagram to help us predict the behavior of the automaton with the set of parameters that we have chosen.
-  * Plot I_max in (p,I) trajectories.
+* Visualization of P_eq map in simulation (with/without vector field), with trajectory
+* Plot I_max in (p,I) trajectories.
 * Input initial lattice by hand (e.g. by clicking cells).
 * Plot of the density of states in p,I space.
-* Simultaneous plotting of both signals in the 2 signals case.
 
 ## Troubleshooting
 The following is a list of possible errors the MATLAB application could give, which are not listed under "Issues". The errors below are displayed as "Error msg. #" in the MATLAB command window.
